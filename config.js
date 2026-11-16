@@ -13,7 +13,7 @@ window.VIBEXA = {
   },
   minAndroid: "8.0",
   releaseDate: "16 Nov 2026",
-  privacyDate: "6 Nov 2026",
+  privacyDate: "16 Nov 2026",
   supportUrl: "https://github.com/vibexaplus/vibexa/issues",
   siteUrl: "https://vibexaplus.github.io/",
   /* Website-only public GoatCounter count address. No account email and no secrets.

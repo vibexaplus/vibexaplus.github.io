@@ -459,7 +459,7 @@ test("site wiring keeps one download, app privacy claims, and the public endpoin
   assert.equal(sandbox.VIBEXA.analytics.scriptUrl, SCRIPT_URL);
   assert.equal(sandbox.VIBEXA.app.file, APK);
   assert.equal(sandbox.VIBEXA.supportUrl, "https://github.com/vibexaplus/vibexa/issues");
-  assert.equal(sandbox.VIBEXA.privacyDate, "6 Nov 2026");
+  assert.equal(sandbox.VIBEXA.privacyDate, "16 Nov 2026");
 
   assert.equal((index.match(/data-dl="app"/g) || []).length, 1);
   assert.equal((index.match(/assets\/analytics\.js/g) || []).length, 1);
@@ -484,7 +484,7 @@ test("site wiring keeps one download, app privacy claims, and the public endpoin
   assert.ok(privacy.includes("#toggle-goatcounter"));
   assert.ok(privacy.includes("skipgc"));
   assert.ok(privacy.includes("does not show a public visitor counter"));
-  assert.ok(privacy.includes("Last updated 6 Nov 2026"));
+  assert.ok(privacy.includes("Last updated 16 Nov 2026"));
   assert.equal(privacy.includes("uses no cookies, analytics or trackers"), false);
   assert.doesNotMatch(privacy, /GDPR compliant|fully compliant|CCPA compliant|we comply|legally compliant/i);
   assert.doesNotMatch(analytics, /visit_count/);
